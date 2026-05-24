@@ -1,0 +1,10 @@
+package com.att.tdp.issueflow.config;
+
+import org.springframework.context.annotation.Configuration;
+import org.springframework.scheduling.annotation.EnableScheduling;
+
+@Configuration
+@EnableScheduling
+public class SchedulerConfig {
+    // Activate the background task scheduler
+}

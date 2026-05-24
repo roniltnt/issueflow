@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    # Adding MODE=PostgreSQL tells H2 to accept Postgres data types like BLOB/bytea
+    url: jdbc:h2:mem:testdb;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+application:
+  security:
+    jwt:
+      secret-key: NDQ1Njc4OTAxMjM0NTY3ODkwMTIzNDU2Nzg5MDEyMzQ1Njc4OTAxMjM0NTY3ODkw
